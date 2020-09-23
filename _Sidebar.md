@@ -1,1 +1,1 @@
-* Allocation Indexes
+* (Allocation Indexes)[https://github.com/rvazarkar/NGUInjector/wiki/Allocation-Indexes]
