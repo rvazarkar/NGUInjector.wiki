@@ -26,3 +26,17 @@
 - (CAP)AT-2 - Block
 - (CAP)AT-3 - Wandoos Energy Dump
 - (CAP)AT-4 - Wandoos Magic Dump
+
+## Diggers
+- 0 - Drop Chance
+- 1 - Wandoos
+- 2 - Stat
+- 3 - Adventure
+- 4 - Energy NGU
+- 5 - Magic NGU
+- 6 - Energy Beard
+- 7 - Magic Beard
+- 8 - PP
+- 9 - Daycare
+- 10 - Blood
+- 11 - EXP
