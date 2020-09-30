@@ -48,17 +48,17 @@
 - (CAP)WAN
 
 ## Augments
-- AUG-0 - Safety Scissors
-- AUG-1 - Danger Scissors
-- AUG-2 - Milk Infusion
-- AUG-3 - Drinking the Milk Too
-- AUG-4 - Cannon Implant
-- AUG-5 - Missile Launcher
-- AUG-6 - Shoulder Mounted
-- AUG-7 - Actual Ammunition
-- AUG-8 - Energy Buster
-- AUG-9 - Charge Shot
-- AUG-10 - Advanced Exoskeleton
-- AUG-11 - Energy Shield
-- AUG-12 - Laser Sword
-- AUG-13 - Quadruple Sided Laser
+- (CAP)AUG-0 - Safety Scissors
+- (CAP)AUG-1 - Danger Scissors
+- (CAP)AUG-2 - Milk Infusion
+- (CAP)AUG-3 - Drinking the Milk Too
+- (CAP)AUG-4 - Cannon Implant
+- (CAP)AUG-5 - Missile Launcher
+- (CAP)AUG-6 - Shoulder Mounted
+- (CAP)AUG-7 - Actual Ammunition
+- (CAP)AUG-8 - Energy Buster
+- (CAP)AUG-9 - Charge Shot
+- (CAP)AUG-10 - Advanced Exoskeleton
+- (CAP)AUG-11 - Energy Shield
+- (CAP)AUG-12 - Laser Sword
+- (CAP)AUG-13 - Quadruple Sided Laser
