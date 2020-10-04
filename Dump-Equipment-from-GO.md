@@ -2,7 +2,8 @@ Go to Gear Optimizer, and press Shift + Shift + I to open the developer tools.
 
 Open console in the developer tools and paste the following:
 
-```let appStates = []
+```
+let appStates = []
 let reactRoot = document.getElementById('app')
 let base
 
@@ -33,5 +34,5 @@ let y = $r.equip; let z = y.accessory.concat(y.head).concat(y.boots).concat(y.ar
 console.log("Saved Loadouts")
 console.log(x)
 console.log("Currently Equipped")
-console.log(z)```
-
+console.log(z)
+```
