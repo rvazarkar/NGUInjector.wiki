@@ -1,4 +1,4 @@
-Go to Gear Optimizer, and press Shift + Shift + I to open the developer tools.
+Go to Gear Optimizer, and press Ctrl + Shift + I in Chrome or F12 in Firefox to open the developer tools.
 
 Open console in the developer tools and paste the following:
 
