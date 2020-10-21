@@ -1,3 +1,5 @@
+The following JSON shows the default stats for every zone. This file can also be used as a template to modify sniping stats. Please suggest updates to me on Discord in the #scripting channel.
+
 ```{
   "zones": {
     "0": {
